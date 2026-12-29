@@ -107,8 +107,8 @@ nav ul li a:hover {
 
     background: linear-gradient(
         135deg,
-        var(--light-bg),
-        #0B2A6B
+        var(--white),
+        #FFFFFF
     );
 
     color: var(--white);
