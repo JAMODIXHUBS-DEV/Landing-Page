@@ -124,6 +124,123 @@ nav ul li a:hover {
     margin-bottom: 30px;
     line-height: 1.8;
 }
+.hero-content {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 30px;
+}
+
+.hero-text {
+    padding: 20px 0;
+}
+
+.hero-tag {
+    display: inline-block;
+    color: var(--primary-color);
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+.hero-text h1 {
+    color: var(--primary-color);
+    font-size: 3rem;
+    line-height: 1.15;
+    margin-bottom: 20px;
+}
+
+.hero-text h1 span {
+    color: var(--accent-color);
+}
+
+.hero-text p {
+    color: var(--text-color);
+    font-size: 1.05rem;
+    line-height: 1.8;
+    max-width: 520px;
+    margin-bottom: 28px;
+}
+
+.hero-image {
+    width: 100%;
+    height: 430px;
+    overflow: hidden;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+
+    -webkit-mask-image: linear-gradient(
+        to right,
+        transparent 0%,
+        black 25%
+    );
+
+    mask-image: linear-gradient(
+        to right,
+        transparent 0%,
+        black 25%
+    );
+}
+
+/* Hero button */
+.hero .btn {
+    display: inline-block;
+    background-color: var(--accent-color);
+    color: var(--primary-color);
+    padding: 14px 25px;
+    border-radius: 30px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.hero .btn:hover {
+    background-color: var(--primary-color);
+    color: var(--white);
+    transform: translateY(-3px);
+}
+
+/* Mobile hero layout */
+@media screen and (max-width: 768px) {
+    .hero {
+        padding: 35px 5%;
+    }
+
+    .hero-content {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .hero-text h1 {
+        font-size: 2.2rem;
+    }
+
+    .hero-image {
+        height: 280px;
+    }
+
+    .hero-image img {
+        -webkit-mask-image: linear-gradient(
+            to bottom,
+            transparent 0%,
+            black 20%
+        );
+
+        mask-image: linear-gradient(
+            to bottom,
+            transparent 0%,
+            black 20%
+        );
+    }
+}
+
 .btn {
     display: inline-block;
     background-color: var(--accent-color);
