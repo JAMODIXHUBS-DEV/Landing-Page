@@ -98,7 +98,7 @@ color: var(--white);
 }
 
 .hero {
-min-height: 30vh;
+min-height: 50vh;
 display: flex;
 flex-direction: column;
 justify-content: center;
