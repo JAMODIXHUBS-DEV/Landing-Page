@@ -52,3 +52,40 @@ body {
     background-color: var(--light-bg);
     color: var(--text-color);
 }
+
+/* HEADER */
+header {
+    background-color: var(--primary-color);
+    color: var(--white);
+    padding: 20px 5%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+/* NAVIGATION */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h2 {
+    color: var(--white);
+    font-size: 1.5rem;
+}
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav ul li a {
+    color: var(--white);
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: var(--accent-color);
+}
