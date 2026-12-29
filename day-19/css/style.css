@@ -105,6 +105,7 @@ justify-content: center;
 align-items: center;
 text-align: center;
 padding: 50px 5%;
+min-height: auto;
 
 background: linear-gradient(  
     135deg,  
@@ -265,7 +266,7 @@ transform: translateY(-3px);
 padding: 80px 5%;
 text-align: center;
 background-color: var(--primary-color);
-
+margin: 0 5%;
 }
 
 .services h2 {
@@ -311,6 +312,7 @@ line-height: 1.6;
 padding: 80px 5%;
 text-align: center;
 background-color: var(--light-bg);
+margin: 0 5.5%;
 }
 
 .gallery h2 {
@@ -354,8 +356,8 @@ color: var(--primary-color);
 /* CONTACT SECTION */
 .contact {
 width: 100%;
-max-width: none;
-margin: 0;
+max-width: 550px;
+margin: 0 auto;
 padding: 80px 5%;
 text-align: center;
 background-color: var(--primary-color);
@@ -410,7 +412,7 @@ border-color: var(--primary-color);
 box-shadow: 0 0 5px rgba(23, 88, 183, 0.3);
 }
 
-/* SUBMIT BUTTON /
+/* SUBMIT BUTTON */
 .contact-form button {
 border: none;
 cursor: pointer;
@@ -418,7 +420,8 @@ font-family: var(--body-font);
 justify-self: start;
 min-width: 180px;
 }
-/ FOOTER */
+
+/* FOOTER */
 footer {
 background-color: var(--primary-color);
 color: var(--white);
