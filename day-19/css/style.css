@@ -368,8 +368,7 @@ nav ul li a:hover {
 
 /* CONTACT FORM */
 .contact-form {
-    width: 100%;
-    max-width: 900px;
+    max-width: 1200px;
     margin: 0 auto;
     display: grid;
     grid-template-columns: repeat(2, 1fr);
