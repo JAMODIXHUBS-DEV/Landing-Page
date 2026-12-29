@@ -260,6 +260,8 @@ nav ul li a:hover {
 .services {
     padding: 80px 5%;
     text-align: center;
+    background-color: var(--primary-color);
+    
 }
 
 .services h2 {
