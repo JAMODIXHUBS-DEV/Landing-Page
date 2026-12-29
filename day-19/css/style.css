@@ -312,7 +312,7 @@ line-height: 1.6;
 padding: 80px 5%;
 text-align: center;
 background-color: var(--light-bg);
-margin: 0 5.5%;
+margin: 0 5%;
 }
 
 .gallery h2 {
@@ -356,7 +356,7 @@ color: var(--primary-color);
 /* CONTACT SECTION */
 .contact {
 width: 100%;
-max-width: 550px;
+max-width: none;
 margin: 0 auto;
 padding: 80px 5%;
 text-align: center;
