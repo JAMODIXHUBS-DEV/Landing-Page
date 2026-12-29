@@ -98,7 +98,7 @@ color: var(--white);
 }
 
 .hero {
-min-height: 50vh;
+min-height: 30vh;
 display: flex;
 flex-direction: column;
 justify-content: center;
@@ -213,7 +213,7 @@ transform: translateY(-3px);
 /* Mobile hero layout */
 @media screen and (max-width: 768px) {
 .hero {
-padding: 50px 5%;
+padding: 35px 5%;
 }
 
 .hero-content {  
