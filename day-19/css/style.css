@@ -299,6 +299,7 @@ nav ul li a:hover {
 }
 
 .service-card p {
+    color: var(--text-color);
     line-height: 1.6;
 }
 /* GALLERY SECTION */
