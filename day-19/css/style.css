@@ -349,6 +349,9 @@ nav ul li a:hover {
 }
 /* CONTACT SECTION */
 .contact {
+    width: 100%;
+    max-width: none;
+    margin: 0;
     padding: 80px 5%;
     text-align: center;
     background-color: var(--primary-color);
