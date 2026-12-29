@@ -305,7 +305,7 @@ nav ul li a:hover {
 .gallery {
     padding: 80px 5%;
     text-align: center;
-    background-color: var(--white);
+    background-color: var(--primary-colour);
 }
 
 .gallery h2 {
@@ -348,6 +348,7 @@ nav ul li a:hover {
 .contact {
     padding: 80px 5%;
     text-align: center;
+    background-color: var(--primary-colour);
 }
 
 .contact h2 {
