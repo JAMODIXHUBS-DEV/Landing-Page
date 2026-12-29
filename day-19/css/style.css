@@ -368,7 +368,8 @@ nav ul li a:hover {
 
 /* CONTACT FORM */
 .contact-form {
-    max-width: 1200px;
+    width: 100%;
+    max-width: 900px;
     margin: 0 auto;
     display: grid;
     grid-template-columns: repeat(2, 1fr);
@@ -411,7 +412,12 @@ nav ul li a:hover {
     border: none;
     cursor: pointer;
     font-family: var(--body-font);
-    justify-self: start;
+    grid-column: 1 / -1;
+    justify-self: center;
+    min-width: 180px;
+} 
+.form-group:nth-child(3) {
+    grid-column: 1 / -1;
 }
 /* FOOTER */
 footer {
