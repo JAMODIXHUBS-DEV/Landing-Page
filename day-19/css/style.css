@@ -1,5 +1,6 @@
 /* BOX SIZING */
-* {
+
+*{ 
   margin: 0;
   padding: 0;
   box-sizing: border-box;
@@ -212,7 +213,7 @@ transform: translateY(-3px);
 /* Mobile hero layout */
 @media screen and (max-width: 768px) {
 .hero {
-padding: 35px 5%;
+padding: 50px 5%;
 }
 
 .hero-content {  
@@ -352,6 +353,9 @@ color: var(--primary-color);
 }
 /* CONTACT SECTION */
 .contact {
+width: 100%;
+max-width: none;
+margin: 0;
 padding: 80px 5%;
 text-align: center;
 background-color: var(--primary-color);
@@ -412,6 +416,7 @@ border: none;
 cursor: pointer;
 font-family: var(--body-font);
 justify-self: start;
+min-width: 180px;
 }
 / FOOTER */
 footer {
