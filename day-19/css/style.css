@@ -277,3 +277,15 @@ nav ul li a:hover {
     cursor: pointer;
     font-family: var(--body-font);
 }
+/* FOOTER */
+footer {
+    background-color: var(--primary-color);
+    color: var(--white);
+    text-align: center;
+    padding: 25px 5%;
+    font-size: 0.9rem;
+}
+
+footer p {
+    margin: 0;
+}
