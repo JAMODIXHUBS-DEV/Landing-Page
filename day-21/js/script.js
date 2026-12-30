@@ -54,10 +54,11 @@ if (studentScore >= 70) {
     console.log("Grade C");
 } else if (studentScore >= 45) {
     console.log("Grade D");
-} else {
+} else if   (studentScore <= 44) {
     console.log("Grade F");
+} else {
+    console.log("Keep Practicing");
 }
-
 // Login Checker
 
 const username = prompt("Enter your username:");
