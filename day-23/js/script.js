@@ -49,15 +49,15 @@ if (isAdult(personAge)) {
 }
 
 // Arrow function
-const add = (a, b) => {
-    return a + b;
+const multiply = (a, b) => {
+    return a * b;
 };
 
 // Call the function
-let result = add(16, 21);
+let result = multiply (15, 22);
 
 // Display result
-console.log("Addition:", result);
+console.log("Multiplication:", result);
 // Function with a default parameter
 function greetUser(name = "My lady") {
     console.log("Welcome, " + name + "!");
