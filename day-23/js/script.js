@@ -78,5 +78,6 @@ function myProfile() {
 }
 
 // Call the function
+myProfile();
 
 console.log(name);
