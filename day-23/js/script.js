@@ -36,18 +36,14 @@ function isAdult(age) {
     return age >= 18;
 }
 
-// Store the result
-let personAge = 15;
+// Ask the user for their age
+let personAge = Number(prompt("How old are you?"));
 
-// Use the function inside an if statement
+// Check whether the person is an adult
+console.log(isAdult(personAge));
+
 if (isAdult(personAge)) {
     console.log("You are an adult.");
 } else {
     console.log("You are not an adult.");
 }
-
-
-
-
-
-
