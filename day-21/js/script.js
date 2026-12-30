@@ -39,3 +39,19 @@ if (age >= 18) {
 } else {
     console.log("You are too young to vote.");
 }
+
+// Grade Program
+
+const score = Number(prompt("Enter your score:"));
+
+if (score >= 70) {
+    console.log("Grade A");
+} else if (score >= 60) {
+    console.log("Grade B");
+} else if (score >= 50) {
+    console.log("Grade C");
+} else if (score >= 45) {
+    console.log("Grade D");
+} else {
+    console.log("Grade F");
+}
