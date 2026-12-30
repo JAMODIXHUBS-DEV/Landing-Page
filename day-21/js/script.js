@@ -58,6 +58,8 @@ if (studentScore >= 70) {
     console.log("Grade F");
 }
 
+// Login Checker
+
 const username = prompt("Enter your username:");
 const password = prompt("Enter your password:");
 
@@ -67,7 +69,7 @@ if (username === "James" && password === "12345") {
     console.log("Invalid username or password");
 }
 
-const day = "Saturday";
+// Weekend Checker
 
 const day = prompt("Enter a day of the week:");
 
@@ -76,6 +78,8 @@ if (day === "Saturday" || day === "Sunday") {
 } else {
     console.log("It's a weekday.");
 }
+
+// NOT Logical Operator
 
 let isLoggedIn = true;
 
