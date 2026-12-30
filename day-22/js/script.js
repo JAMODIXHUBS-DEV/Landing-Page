@@ -53,3 +53,14 @@ console.log("My Hobbies:");
 for (let hobby of hobbies) {
     console.log("i enjoy" hobby);
 }
+
+
+
+let count = 1;
+
+console.log("Counting from 1 to 5:");
+
+while (count <= 5) {
+    console.log(count);
+    count++;
+}
