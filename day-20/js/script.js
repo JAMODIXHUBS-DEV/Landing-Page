@@ -5,3 +5,31 @@ console.log("Hello, JavaScript!");
 // Display my learning progress
 console.log("I am learning JavaScript on Day 20.");
 
+
+// Store personal information in variables
+const name = "JAMODIX";
+let age = 25;
+const profession = "Aspiring Web Developer";
+const country = "Nigeria";
+
+// Display personal information
+console.log(name);
+console.log(age);
+console.log(profession);
+console.log(country);
+
+
+// STRING DATA TYPE
+const hobby = "Web Development";
+
+// NUMBER DATA TYPE
+const yearsOfExperience = 0;
+
+// BOOLEAN DATA TYPE
+const isLearningJavaScript = true;
+
+// CHECK THE DATA TYPES
+console.log(typeof hobby);
+console.log(typeof yearsOfExperience);
+console.log(typeof isLearningJavaScript);
+
