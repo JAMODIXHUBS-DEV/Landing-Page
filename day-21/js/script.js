@@ -58,8 +58,8 @@ if (studentScore >= 70) {
     console.log("Grade F");
 }
 
-const username = "James";
-const password = "12345";
+const username = prompt("Enter your username:");
+const password = prompt("Enter your password:");
 
 if (username === "James" && password === "12345") {
     console.log("Login successful");
@@ -68,6 +68,8 @@ if (username === "James" && password === "12345") {
 }
 
 const day = "Saturday";
+
+const day = prompt("Enter a day of the week:");
 
 if (day === "Saturday" || day === "Sunday") {
     console.log("It's the weekend!");
