@@ -47,15 +47,15 @@ if (isNaN(age) || age <= 0) {
 const studentScore = Number(prompt("Enter your score:"));
 
 if (studentScore >= 70) {
-    console.log("Grade A");
+    console.log(`Grade: A | Score: ${studentScore}`);
 } else if (studentScore >= 60) {
-    console.log("Grade B");
+    console.log(`Grade: B | Score: ${studentScore}`);
 } else if (studentScore >= 50) {
-    console.log("Grade C");
+    console.log(`Grade: C | Score: ${studentScore}`);
 } else if (studentScore >= 45) {
-    console.log("Grade D");
-} else if   (studentScore <= 44) {
-    console.log("Grade F");
+    console.log(`Grade: D | Score: ${studentScore}`);
+}  else if   (studentScore <= 44) {
+    console.log(`Grade: F | Score: ${studentScore}`);
 } else {
     console.log("Keep Practicing");
 }
