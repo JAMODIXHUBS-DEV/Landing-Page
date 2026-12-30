@@ -58,5 +58,12 @@ let result = add(16, 21);
 
 // Display result
 console.log("Addition:", result);
+// Function with a default parameter
+function greetUser(name = "My lady") {
+    console.log("Welcome, " + name + "!");
+}
 
+// Calling the function
+greetUser("Queen Gift");
+greetUser();
 
