@@ -55,3 +55,24 @@ if (score >= 70) {
 } else {
     console.log("Grade F");
 }
+
+const username = "James";
+const password = "12345";
+
+if (username === "James" && password === "12345") {
+    console.log("Login successful");
+} else {
+    console.log("Invalid username or password");
+}
+
+const day = "Saturday";
+
+if (day === "Saturday" || day === "Sunday") {
+    console.log("It's the weekend!");
+} else {
+    console.log("It's a weekday.");
+}
+
+let isLoggedIn = true;
+
+console.log(!isLoggedIn); // false
