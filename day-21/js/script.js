@@ -33,9 +33,10 @@ console.log(c !== d); // true
 // Voting Eligibility Checker
 
 const age = Number(prompt("Enter your age:"));
+
 if (isNaN(age) || age <= 0) {
     console.log("Please enter a valid age.");
-if (age >= 18) {
+} else if (age >= 18) {
     console.log("You can vote.");
 } else {
     console.log("You are too young to vote.");
@@ -43,15 +44,15 @@ if (age >= 18) {
 
 // Grade Program
 
-const score = Number(prompt("Enter your score:"));
+const studentScore = Number(prompt("Enter your score:"));
 
-if (score >= 70) {
+if (studentScore >= 70) {
     console.log("Grade A");
-} else if (score >= 60) {
+} else if (studentScore >= 60) {
     console.log("Grade B");
-} else if (score >= 50) {
+} else if (studentScore >= 50) {
     console.log("Grade C");
-} else if (score >= 45) {
+} else if (studentScore >= 45) {
     console.log("Grade D");
 } else {
     console.log("Grade F");
