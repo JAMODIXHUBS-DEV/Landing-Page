@@ -30,3 +30,24 @@ let finalPrice = calculateDiscount(5000, 10);
 console.log("Original Price: ₦5000");
 console.log("Discount: 10%");
 console.log("Final Price: ₦" + finalPrice);
+
+// Function to check adulthood
+function isAdult(age) {
+    return age >= 18;
+}
+
+// Store the result
+let personAge = 20;
+
+// Use the function inside an if statement
+if (isAdult(personAge)) {
+    console.log("You are an adult.");
+} else {
+    console.log("You are not an adult.");
+}
+
+
+
+
+
+
