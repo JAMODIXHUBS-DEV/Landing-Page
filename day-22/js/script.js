@@ -55,7 +55,7 @@ for (let hobby of hobbies) {
 }
 
 
-
+// Counting backwards from 1 to 5
 let count = 1;
 
 console.log("Counting from 1 to 5:");
@@ -64,3 +64,16 @@ while (count <= 5) {
     console.log(count);
     count++;
 }
+
+// Counting backwards from 5 to 1
+
+let countdown = 5;
+
+console.log("Countdown:");
+
+while (countdown >= 1) {
+    console.log(countdown);
+    countdown--;
+}
+
+console.log("Blast off!");
