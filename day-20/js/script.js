@@ -7,7 +7,7 @@ console.log("I am learning JavaScript on Day 20.");
 
 
 // Store personal information in variables
-const name = "JAMODIX";
+const name = "James Izebhokhae";
 let age = 25;
 const profession = "Aspiring Web Developer";
 const country = "Nigeria";
@@ -33,3 +33,8 @@ console.log(typeof hobby);
 console.log(typeof yearsOfExperience);
 console.log(typeof isLearningJavaScript);
 
+
+// TEMPLATE LITERALS
+const introduction = `My name is ${name}. I am ${age} years old. I am an ${profession} from ${country}.`;
+
+console.log(introduction);
