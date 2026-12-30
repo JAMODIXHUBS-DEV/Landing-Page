@@ -47,3 +47,16 @@ if (isAdult(personAge)) {
 } else {
     console.log("You are not an adult.");
 }
+
+// Arrow function
+const add = (a, b) => {
+    return a + b;
+};
+
+// Call the function
+let result = add(16, 21);
+
+// Display result
+console.log("Addition:", result);
+
+
