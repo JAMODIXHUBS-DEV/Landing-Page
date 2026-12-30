@@ -29,3 +29,13 @@ console.log(a >= b);  // true
 console.log(a <= b);  // false
 console.log(a === b); // false
 console.log(a !== b); // true
+
+// Voting Eligibility Checker
+
+const age = Number(prompt("Enter your age:"));
+
+if (age >= 18) {
+    console.log("You can vote.");
+} else {
+    console.log("You are too young to vote.");
+}
