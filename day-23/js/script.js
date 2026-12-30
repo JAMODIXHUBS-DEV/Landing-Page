@@ -67,3 +67,15 @@ function greetUser(name = "My lady") {
 greetUser("Queen Gift");
 greetUser();
 
+
+// Function scope
+function myProfile() {
+    let name = "JAMODIXHUBS";
+    let profession = "Aspiring Web Developer";
+
+    console.log("Name:", name);
+    console.log("Profession:", profession);
+}
+
+// Call the function
+myProfile();
