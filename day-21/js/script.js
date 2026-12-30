@@ -7,7 +7,7 @@ console.log(a + b); // Addition
 console.log(a - b); // Subtraction
 console.log(a * b); // Multiplication
 console.log(a / b); // Division
-console.log(a % b); // Modulus (remainder)
+console.log(a % b); // Modulus (remainder)//
 
 // Assignment shortcut +=
 let score = 10;
@@ -59,6 +59,24 @@ if (studentScore >= 70) {
 } else {
     console.log("Keep Practicing");
 }
+
+console.log(`Addition: ${a + b}`);
+console.log(`Subtraction: ${a - b}`);
+console.log(`Multiplication: ${a * b}`);
+console.log(`Division: ${a / b}`);
+console.log(`Modulus: ${a % b}`);
+
+console.log(`Assignment shortcut: ${score}`);
+
+console.log(`Increment shortcut: ${count}`);
+
+console.log(`20 > 10: ${c > d}`);
+console.log(`20 < 10: ${c < d}`);
+console.log(`20 >= 10: ${c >= d}`);
+console.log(`20 <= 10: ${c <= d}`);
+console.log(`20 === 10: ${c === d}`);
+console.log(`20 !== 10: ${c !== d}`);
+
 // Login Checker
 
 const username = prompt("Enter your username:");
