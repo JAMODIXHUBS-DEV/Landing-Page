@@ -90,3 +90,18 @@ for (let num of numbers) {
 
 console.log("Numbers:", numbers);
 console.log("Total Sum:", total);
+
+//  FIND THE LARGEST NUMBER
+
+const scores = [45, 89, 23, 100, 67];
+
+let largest = scores[0];
+
+for (let score of scores) {
+    if (score > largest) {
+        largest = score;
+    }
+}
+
+console.log("Scores:", scores);
+console.log("Largest Score:", largest);
