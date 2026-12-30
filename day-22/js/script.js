@@ -93,7 +93,7 @@ console.log("Total Sum:", total);
 
 //  FIND THE LARGEST NUMBER
 
-const scores = [45, 89, 23, 100, 67];
+const scores = [10, 20, 30, 40, 50];
 
 let largest = scores[0];
 
