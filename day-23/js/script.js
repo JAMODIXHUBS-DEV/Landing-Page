@@ -4,5 +4,5 @@ function greet(name) {
 }
 
 // Calling the function
-greet("JAMODIX");
-greet("David");
+greet("Odion");
+greet("Isioma");
