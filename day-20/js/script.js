@@ -38,3 +38,16 @@ console.log(typeof isLearningJavaScript);
 const introduction = `My name is ${name}. I am ${age} years old. I am an ${profession} from ${country}.`;
 
 console.log(introduction);
+
+
+// ARITHMETIC OPERATORS
+
+const num1 = 20;
+const num2 = 10;
+
+console.log("Addition:", num1 + num2);
+console.log("Subtraction:", num1 - num2);
+console.log("Multiplication:", num1 * num2);
+console.log("Division:", num1 / num2);
+console.log("Remainder:", num1 % num2);
+console.log("Exponentiation:", 2 ** 3);
