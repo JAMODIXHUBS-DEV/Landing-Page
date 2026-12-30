@@ -76,4 +76,17 @@ while (countdown >= 1) {
     countdown--;
 }
 
-console.log("Blast off!");
+console.log("Go");
+
+// SUM OF NUMBERS IN AN ARRAY
+
+const numbers = [10, 20, 30, 40, 50];
+
+let total = 0;
+
+for (let num of numbers) {
+    total += num;
+}
+
+console.log("Numbers:", numbers);
+console.log("Total Sum:", total);
