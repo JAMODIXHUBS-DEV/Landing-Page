@@ -37,7 +37,7 @@ function isAdult(age) {
 }
 
 // Store the result
-let personAge = 20;
+let personAge = 15;
 
 // Use the function inside an if statement
 if (isAdult(personAge)) {
