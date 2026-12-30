@@ -40,7 +40,7 @@ for (let i = 1; i <= 10; i++) {
 }
 
 
-let number = 7;
+let number = 10;
 
 console.log("Multiplication Table of " + number);
 
