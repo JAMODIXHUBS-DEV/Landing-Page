@@ -51,7 +51,7 @@ for (let i = 1; i <= 12; i++) {
 console.log("My Hobbies:");
 
 for (let hobby of hobbies) {
-    console.log("i enjoy", hobby);
+    console.log(`I enjoy ${hobby}`);
 }
 
 
