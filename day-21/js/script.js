@@ -20,20 +20,21 @@ count++;
 console.log(count);
 // Comparison Operators
 
-let a = 20;
-let b = 10;
+let c = 20;
+let d = 10;
 
-console.log(a > b);   // true
-console.log(a < b);   // false
-console.log(a >= b);  // true
-console.log(a <= b);  // false
-console.log(a === b); // false
-console.log(a !== b); // true
+console.log(c > d);   // true
+console.log(c < d);   // false
+console.log(c >= d);  // true
+console.log(c <= d);  // false
+console.log(c === d); // false
+console.log(c !== d); // true
 
 // Voting Eligibility Checker
 
 const age = Number(prompt("Enter your age:"));
-
+if (isNaN(age) || age <= 0) {
+    console.log("Please enter a valid age.");
 if (age >= 18) {
     console.log("You can vote.");
 } else {
