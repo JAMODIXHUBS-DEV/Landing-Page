@@ -14,3 +14,19 @@ console.log("First Hobby:", hobbies[0]);
 
 // Print the number of hobbies
 console.log("Total Hobbies:", hobbies.length);
+
+
+// Add a new hobby using push()
+hobbies.push("hairdressing");
+
+console.log("After adding:", hobbies);
+
+// Remove the last hobby using pop()
+hobbies.pop();
+
+console.log("After removing:", hobbies);
+
+// Change an item using its index
+hobbies[1] = "Web Development";
+
+console.log("After updating:", hobbies);
