@@ -9,7 +9,7 @@ const hobbies = [
     "Photography"
 ];
 
-// Print the first hobby
+// Print the first hobby 
 console.log("First Hobby:", hobbies[0]);
 
 // Print the number of hobbies
