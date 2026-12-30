@@ -35,11 +35,11 @@ console.log(c !== d); // true
 const age = Number(prompt("Enter your age:"));
 
 if (isNaN(age) || age <= 0) {
-    console.log("Please enter a valid age.");
+    console.log(`Voting Eligibility: Please enter a valid age.`);
 } else if (age >= 18) {
-    console.log("You can vote.");
+    console.log(`Voting Eligibility: You can vote. Your age is ${age}.`);
 } else {
-    console.log("You are too young to vote.");
+    console.log(`Voting Eligibility: You are too young to vote. Your age is ${age}.`);
 }
 
 // Grade Program
