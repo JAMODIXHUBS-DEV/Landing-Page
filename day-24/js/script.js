@@ -13,7 +13,7 @@ const list = document.querySelector("#hobby-list");
 heading.textContent = "Hello from JavaScript!";
 
 // Change the heading colour
-heading.style.color = "#665191";
+heading.style.color = "#FFFFFF";
 
 
 // Add highlight class to the heading
