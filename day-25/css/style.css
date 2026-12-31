@@ -1,7 +1,77 @@
+/* General styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fb;
+    color: #1a1a1a;
+    margin: 0;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+/* Main heading */
+h1 {
+    background-color: #0b2a6b;
+    color: white;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+/* Section headings */
+h2 {
+    color: #1758b7;
+    margin-top: 30px;
+}
+
+/* Counter display */
+#display {
+    font-size: 35px;
+    font-weight: bold;
+    color: #0b2a6b;
+}
+
+/* Buttons */
+button {
+    background-color: #1758b7;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    margin: 5px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* Button hover */
+button:hover {
+    background-color: #0b2a6b;
+}
+
+/* Input fields */
+input {
+    padding: 12px;
+    width: 80%;
+    max-width: 300px;
+    border: 1px solid #1758b7;
+    border-radius: 6px;
+    margin: 10px 0;
+    box-sizing: border-box;
+}
+
+/* Form */
+form {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 400px;
+    margin: 20px auto;
+}
+
+/* Success and error messages */
 .success {
     color: green;
+    font-weight: bold;
 }
 
 .error {
     color: red;
+    font-weight: bold;
 }
