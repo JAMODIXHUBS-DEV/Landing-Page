@@ -15,11 +15,19 @@ subtractButton.addEventListener("click", subtractOne);
 resetButton.addEventListener("click", resetCount);
 
 // Functions (we will complete these in Step 49)
+let count = 0;
+
 function addOne() {
+    count++;
+    display.textContent = count;
 }
 
 function subtractOne() {
+    count--;
+    display.textContent = count;
 }
 
 function resetCount() {
+    count = 0;
+    display.textContent = count;
 }
