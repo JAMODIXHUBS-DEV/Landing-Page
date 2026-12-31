@@ -9,3 +9,7 @@ heading.textContent = "Hello from JavaScript!";
 
 // Change the heading colour
 heading.style.color = "#665191";
+
+
+// Add highlight class to the heading
+heading.classList.add("highlight");
