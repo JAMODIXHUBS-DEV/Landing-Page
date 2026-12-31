@@ -19,11 +19,12 @@ heading.style.color = "#665191";
 // Add highlight class to the heading
 heading.classList.add("highlight");
 
+// Remove the highlight class
+heading.classList.remove("highlight");
+
 // Toggle the highlight class
 heading.classList.toggle("highlight");
 
-// Remove the highlight class
-heading.classList.remove("highlight");
 
 // Select the image
 const image = document.querySelector("#profile-image");
@@ -51,14 +52,9 @@ button.textContent = "Click Me!";
 button.addEventListener("click", function() {
     heading.textContent = "You clicked the button!";
 
-    document.body.style.backgroundColor = "#F4B400";
+    document.body.style.backgroundColor = "#F4F7FB";
 
    image.setAttribute("src", "images/new-profile.jpg");
 
     image.setAttribute("alt", "My updated profile picture");
 });
-
-// Mood changer practice
-heading.textContent = "My Mood Has Changed!";
-heading.style.color = "#665191";
-heading.classList.add("highlight");
