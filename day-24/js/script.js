@@ -57,3 +57,8 @@ button.addEventListener("click", function() {
 
     image.setAttribute("alt", "My updated profile picture");
 });
+
+// Mood changer practice
+heading.textContent = "My Mood Has Changed!";
+heading.style.color = "#665191";
+heading.classList.add("highlight");
