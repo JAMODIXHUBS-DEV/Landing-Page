@@ -1,1 +1,49 @@
+/* GENERAL STYLING */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F4F7FB;
+    color: #1A1A1A;
+    padding: 30px;
+    text-align: center;
+}
+
+h1 {
+    color: #1758B7;
+    margin-bottom: 15px;
+}
+
+p {
+    margin-bottom: 20px;
+    font-size: 18px;
+}
+
+button {
+    background-color: #1758B7;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+
+img {
+    display: block;
+    width: 150px;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
+/* HIGHLIGHT CLASS */
+.highlight {
+    color: teal;
+    background-color: #F4B400;
+    padding: 10px;
+    border-radius: 6px;
+}
