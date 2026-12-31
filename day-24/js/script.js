@@ -16,3 +16,6 @@ heading.classList.add("highlight");
 
 // Toggle the highlight class
 heading.classList.toggle("highlight");
+
+// Remove the highlight class
+heading.classList.remove("highlight");
