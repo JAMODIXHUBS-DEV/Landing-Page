@@ -54,7 +54,7 @@ button.addEventListener("click", function() {
 
     document.body.style.backgroundColor = "#EEEAF5";
     
-   image.setAttribute("src", "images/new-profile.jpg");
+   image.setAttribute("src", "images/new-profile.jpeg");
 
     image.setAttribute("alt", "My updated profile picture");
 });
