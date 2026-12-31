@@ -52,8 +52,8 @@ button.textContent = "Click Me!";
 button.addEventListener("click", function() {
     heading.textContent = "You clicked the button!";
 
-    document.body.style.backgroundColor = "#F4F7FB";
-
+    document.body.style.backgroundColor = "#EEEAF5";
+    
    image.setAttribute("src", "images/new-profile.jpg");
 
     image.setAttribute("alt", "My updated profile picture");
