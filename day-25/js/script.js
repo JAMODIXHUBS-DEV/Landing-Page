@@ -49,3 +49,9 @@ form.addEventListener("submit", function(event) {
     event.preventDefault();
 
 });
+
+if (name === "" || !email.includes("@")) {
+    message.textContent = "Please enter your name and a valid email.";
+} else {
+    message.textContent = "Thanks, " + name + "! You are signed up.";
+}
