@@ -13,3 +13,6 @@ heading.style.color = "#665191";
 
 // Add highlight class to the heading
 heading.classList.add("highlight");
+
+// Toggle the highlight class
+heading.classList.toggle("highlight");
