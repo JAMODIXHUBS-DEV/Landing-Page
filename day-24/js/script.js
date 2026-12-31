@@ -25,3 +25,12 @@ const image = document.querySelector("img");
 
 // Change the image alt attribute
 image.setAttribute("alt", "My Business profile photograph");
+
+// Create a new paragraph
+const newParagraph = document.createElement("p");
+
+// Add text to the paragraph
+newParagraph.textContent = "I created this paragraph using JavaScript!";
+
+// Add the paragraph to the webpage
+document.body.append(newParagraph);
