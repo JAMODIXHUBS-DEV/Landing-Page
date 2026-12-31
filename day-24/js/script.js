@@ -1,8 +1,13 @@
-// Select the heading
-const heading = document.querySelector("h1");
+// Select HTML elements using their IDs
 
-// Select the list
-const list = document.querySelector("ul");
+const heading = document.querySelector("#main-heading");
+
+const description = document.querySelector("#description");
+
+const button = document.querySelector("#mood-button");
+
+const list = document.querySelector("#hobby-list");
+
 
 // Change the heading text
 heading.textContent = "Hello from JavaScript!";
@@ -21,7 +26,8 @@ heading.classList.toggle("highlight");
 heading.classList.remove("highlight");
 
 // Select the image
-const image = document.querySelector("img");
+const image = document.querySelector("#profile-image");
+
 
 // Change the image alt attribute
 image.setAttribute("alt", "My Business profile photograph");
