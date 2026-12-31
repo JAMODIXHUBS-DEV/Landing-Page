@@ -36,6 +36,8 @@ button {
 img {
     display: block;
     width: 150px;
+    height: 150px;
+    object-fit: cover;
     margin: 20px auto;
     border-radius: 10px;
 }
