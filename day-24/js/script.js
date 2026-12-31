@@ -52,7 +52,7 @@ button.textContent = "Click Me!";
 button.addEventListener("click", function() {
     heading.textContent = "You clicked the button!";
 
-    document.body.style.backgroundColor = "#EEEAF5";
+    document.body.style.backgroundColor = "pink";
     
    image.setAttribute("src", "images/new-profile.jpeg");
 
