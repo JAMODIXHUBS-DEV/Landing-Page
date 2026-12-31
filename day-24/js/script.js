@@ -43,3 +43,6 @@ document.body.append(newParagraph);
 
 // Change the paragraph text
 description.textContent = "I am learning JavaScript DOM manipulation!";
+
+// Change the button text
+button.textContent = "Click Me!";
