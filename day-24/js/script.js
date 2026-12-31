@@ -40,3 +40,6 @@ newParagraph.textContent = "I created this paragraph using JavaScript!";
 
 // Add the paragraph to the webpage
 document.body.append(newParagraph);
+
+// Change the paragraph text
+description.textContent = "I am learning JavaScript DOM manipulation!";
