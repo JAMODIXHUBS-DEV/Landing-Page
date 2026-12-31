@@ -19,3 +19,9 @@ heading.classList.toggle("highlight");
 
 // Remove the highlight class
 heading.classList.remove("highlight");
+
+// Select the image
+const image = document.querySelector("img");
+
+// Change the image alt attribute
+image.setAttribute("alt", "My Business profile photograph");
