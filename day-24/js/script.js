@@ -52,4 +52,6 @@ button.addEventListener("click", function() {
     heading.textContent = "You clicked the button!";
 
     document.body.style.backgroundColor = "#F4B400";
+
+    image.setAttribute("src", "images/new-profile.jpg");
 });
