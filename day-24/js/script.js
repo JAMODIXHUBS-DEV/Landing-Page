@@ -46,3 +46,9 @@ description.textContent = "I am learning JavaScript DOM manipulation!";
 
 // Change the button text
 button.textContent = "Click Me!";
+
+
+// Listen for button clicks
+button.addEventListener("click", function() {
+    heading.textContent = "You clicked the button!";
+});
