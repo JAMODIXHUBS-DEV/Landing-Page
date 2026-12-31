@@ -40,3 +40,12 @@ const namePreview = document.getElementById("namePreview");
 nameInput.addEventListener("input", function() {
     namePreview.textContent = "Hello, " + nameInput.value + "!";
 });
+// Select the form and message
+const form = document.getElementById("signupForm");
+const message = document.getElementById("message");
+
+// Listen for form submission
+form.addEventListener("submit", function(event) {
+    event.preventDefault();
+
+});
