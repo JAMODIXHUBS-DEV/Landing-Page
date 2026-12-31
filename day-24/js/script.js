@@ -6,3 +6,6 @@ const list = document.querySelector("ul");
 
 // Change the heading text
 heading.textContent = "Hello from JavaScript!";
+
+// Change the heading colour
+heading.style.color = "#665191";
