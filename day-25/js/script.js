@@ -48,17 +48,15 @@ const message = document.getElementById("message");
 form.addEventListener("submit", function(event) {
     event.preventDefault();
 
-});
+    const name = form.elements["name"].value.trim();
+    const email = form.elements["email"].value.trim();
 
-if (name === "" || !email.includes("@")) {
-    message.textContent = "Please enter your name and a valid email.";
-    message.className = "error";
-} else {
-    message.textContent = "Thanks, " + name + "! You are signed up.";
-    message.className = "success";
-}
-} else {
-    message.textContent = "Thanks, " + name + "! You are signed up.";
-    message.className = "success";
-    form.reset();
-}
+    if (name === "" || !email.includes("@")) {
+        message.textContent = "Please enter your name and a valid email.";
+        message.className = "error";
+    } else {
+        message.textContent = "Thanks, " + name + "! You are signed up.";
+        message.className = "success";
+        form.reset();
+    }
+});
