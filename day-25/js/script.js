@@ -57,3 +57,8 @@ if (name === "" || !email.includes("@")) {
     message.textContent = "Thanks, " + name + "! You are signed up.";
     message.className = "success";
 }
+} else {
+    message.textContent = "Thanks, " + name + "! You are signed up.";
+    message.className = "success";
+    form.reset();
+}
