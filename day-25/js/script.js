@@ -31,3 +31,12 @@ function resetCount() {
     count = 0;
     display.textContent = count;
 }
+
+// Select the name input and preview
+const nameInput = document.getElementById("nameInput");
+const namePreview = document.getElementById("namePreview");
+
+// Listen for input events
+nameInput.addEventListener("input", function() {
+    namePreview.textContent = "Hello, " + nameInput.value + "!";
+});
