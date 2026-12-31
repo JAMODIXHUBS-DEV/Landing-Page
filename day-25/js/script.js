@@ -52,6 +52,8 @@ form.addEventListener("submit", function(event) {
 
 if (name === "" || !email.includes("@")) {
     message.textContent = "Please enter your name and a valid email.";
+    message.className = "error";
 } else {
     message.textContent = "Thanks, " + name + "! You are signed up.";
+    message.className = "success";
 }
